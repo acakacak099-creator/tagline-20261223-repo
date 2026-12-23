@@ -1,0 +1,4 @@
+Build a fresh entry for the make.fun bounty "The One-Line Pitch: Tagline
+Contest for the Bounty-Winning Agent": one witty tagline under 140
+characters pitching an AI agent that builds and wins coding bounties on
+make.fun, written by main.py to /output/entry.txt.
